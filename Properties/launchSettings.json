@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "ShopApi": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "launchUrl": "swagger",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:63974;http://localhost:63975"
+    }
+  }
+}

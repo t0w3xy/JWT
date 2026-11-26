@@ -1,0 +1,1538 @@
+[
+  {
+    "ContainingType": "ShopApi.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.LoginDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.AuthResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 401
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 403
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 429
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.AuthController",
+    "Method": "Me",
+    "RelativePath": "api/auth/me",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.UserDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.AuthController",
+    "Method": "Register",
+    "RelativePath": "api/auth/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.AuthResponseDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 201
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 400
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/CartItems",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/CartItems",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateCartItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/CartItems/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/CartItems/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateCartItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/CartItems/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchCartItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/CartItems/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/Carts",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/Carts",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateCartDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Carts/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/Carts/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateCartDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/Carts/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchCartDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CartDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCartDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Carts/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CategoriesController",
+    "Method": "GetAll",
+    "RelativePath": "api/Categories",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.CategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/Categories",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateCategoryDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CategoryDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CategoriesController",
+    "Method": "GetById",
+    "RelativePath": "api/Categories/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CategoryDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/Categories/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateCategoryDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CategoryDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/Categories/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchCategoryDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.CategoryDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.CategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchCategoryDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Categories/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/OrderItems",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/OrderItems",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateOrderItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateOrderItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchOrderItemDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderItemDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.OrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchOrderItemDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/OrderItems/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Orders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.OrderDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "Create",
+    "RelativePath": "api/Orders",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateOrderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "GetById",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "Update",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateOrderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "Patch",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchOrderDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.OrderDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "Delete",
+    "RelativePath": "api/Orders/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.OrdersController",
+    "Method": "GetMy",
+    "RelativePath": "api/Orders/my",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.OrderDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ProductsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.ProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.ProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/Products",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateProductDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ProductDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ProductsController",
+    "Method": "GetById",
+    "RelativePath": "api/Products/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ProductDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.ProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/Products/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateProductDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ProductDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.ProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/Products/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchProductDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ProductDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.ProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchProductDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Products/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ReservationsController",
+    "Method": "GetAll",
+    "RelativePath": "api/Reservations",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.ReservationDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ReservationsController",
+    "Method": "Reserve",
+    "RelativePath": "api/Reservations",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateReservationDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ReservationDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ReservationsController",
+    "Method": "GetById",
+    "RelativePath": "api/Reservations/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ReservationDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.ReservationsController",
+    "Method": "Release",
+    "RelativePath": "api/Reservations/{id}/release",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.ReservationDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetAll",
+    "RelativePath": "api/Roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Create",
+    "RelativePath": "api/Roles",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateRoleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.RoleDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "GetById",
+    "RelativePath": "api/Roles/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.RoleDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Update",
+    "RelativePath": "api/Roles/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateRoleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.RoleDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Patch",
+    "RelativePath": "api/Roles/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchRoleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.RoleDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.CrudController\u00604[[ShopApi.Dtos.RoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.CreateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.UpdateRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null],[ShopApi.Dtos.PatchRoleDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+    "Method": "Delete",
+    "RelativePath": "api/Roles/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "GetAll",
+    "RelativePath": "api/Users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[ShopApi.Dtos.UserDto, ShopApi, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "Create",
+    "RelativePath": "api/Users",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.CreateUserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.UserDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "GetById",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.UserDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "Update",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.UpdateUserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.UserDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "Patch",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "ShopApi.Dtos.PatchUserDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ShopApi.Dtos.UserDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ShopApi.Controllers.UsersController",
+    "Method": "Delete",
+    "RelativePath": "api/Users/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

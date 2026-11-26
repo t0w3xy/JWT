@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\dtos\\cartitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:dtos\\cartitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\dtos\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:dtos\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|c:\\users\\jiod\\desktop\\asp\\shopapi\\shopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7700BF7F-5A31-B1BF-2B88-9259EF85AAF2}|ShopApi.csproj|solutionrelative:shopapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:51:31.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CartItemDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\CartItemDtos.cs",
+              "RelativeDocumentMoniker": "Dtos\\CartItemDtos.cs",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\CartItemDtos.cs",
+              "RelativeToolTip": "Dtos\\CartItemDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:40:43.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "Dtos\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\AuthDtos.cs",
+              "RelativeToolTip": "Dtos\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:40:39.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T18:40:16.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\ProductDtos.cs",
+              "RelativeDocumentMoniker": "Dtos\\ProductDtos.cs",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\Dtos\\ProductDtos.cs",
+              "RelativeToolTip": "Dtos\\ProductDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T08:42:51.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShopApi.csproj",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\ShopApi.csproj",
+              "RelativeDocumentMoniker": "ShopApi.csproj",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\ShopApi.csproj",
+              "RelativeToolTip": "ShopApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-05T16:05:01.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Jiod\\Desktop\\ASP\\ShopApi\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-05T16:02:48.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
